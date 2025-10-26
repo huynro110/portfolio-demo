@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="jp">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Le Xuan Huy — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <!-- DESKTOP NAV -->
+    <nav id="desktop-nav">
+      <div class="logo">Le Xuan Huy</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HAMBURGER NAV -->
+    <nav id="hamburger-nav">
+      <div class="logo">Le Xuan Huy</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+
+    <!-- PROFILE -->
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="./assets/profile-pic.jpg" alt="Le Xuan Huy profile picture" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">こんにちは、私はは HUYです。</p>
+        <h1 class="title">Le Xuan Huy</h1>
+        <p class="section__text__p2">留学生</p>
+
+    
+          <div class="btn-container">
+          <!-- Nút tải CV -->
+          <a href="assets/resume-example.jpg" download="Le_Xuan_Huy_CV.jpg">
+            <button class="btn btn-color-1">履歴書をダウンロード</button>
+          </a>
+
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            連絡先
+          </button>
+        </div>
+
+        <div id="socials-container">
+          <!-- FACEBOOK ICON -->
+          <img
+            src="./assets/facebook.png"
+            alt="My Facebook profile"
+            class="icon"
+            onclick="location.href='https://www.facebook.com/share/1Ebx2nUsXs/?mibextid=wwXIfr'"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <p class="section__text__p1">もっと知る</p>
+      <h1 class="title">自己紹介</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="./assets/about-pic.jpg"
+            alt="Profile picture"
+            class="about-pic"
+          />
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./assets/experience.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <h3>経験</h3>
+              <p>基本的なHTMLとCSS</p>
+            </div>
+            <div class="details-container">
+              <img
+                src="./assets/education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>学歴</h3>
+              <p>日本で在学中<br/>日本語レベル：N3</p>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              私は現在日本に在住しているベトナム人留学生です。
+ITと日本文化に強い関心を持ち、日本語とWebデザインのスキルを磨いています。
+私の目標は、デジタルハリウッド大学でWebデザインを学び、
+テクノロジーを通して日本とベトナムをつなぐクリエイターになることです。
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#experience'"
+      />
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <p class="section__text__p1">経験を</p>
+      <h1 class="title">紹介</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">フロントエンド開発
+</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>HTML</h3>
+                  <p>基礎</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>CSS</h3>
+                  <p>基礎</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#projects'"
+      />
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <p class="section__text__p1">最近の</p>
+      <h1 class="title">プロジェクト</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container" style="text-align:center;">
+            <h2 class="experience-sub-title project-title" style="margin-bottom:0.5rem;">
+              プロジェクト
+            </h2>
+            <p>公開中のプロジェクトはまだありません。</p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#contact'"
+      />
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <p class="section__text__p1">お問い合わせ
+</p>
+      <h1 class="title">連絡先</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:huybaomc123mc@gmail.com">huybaomc123mc@gmail.com</a></p>
+        </div>
+        <!-- ĐÃ XOÁ LINKEDIN -->
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">自己紹介</a></li>
+            <li><a href="#experience">経験</a></li>
+            <li><a href="#projects">プロジェクト</a></li>
+            <li><a href="#contact">連絡</a></li>
+          </ul>
+        </div>
+      </nav>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
